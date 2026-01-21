@@ -2,7 +2,7 @@ const items = ["sword", "spear", "axe"];
 const itemDiv = document.getElementById("items");
 items.forEach(item => {
     if (itemDiv === null) return;
-    itemDiv.insertAdjacentHTML("afterbegin", `<button>${item}</button><br>`);
+    itemDiv.insertAdjacentHTML("beforeend", `<button>${item}</button><br>`);
 });
 
 // const enemies = ["orc", "goblin", "chach"];
@@ -18,5 +18,5 @@ const enemies = ["orc", "goblin", "chach"];
 const enemyDiv = document.getElementById("enemies");
 enemies.forEach(enemy => {
     if (enemyDiv === null) return;
-    enemyDiv.insertAdjacentHTML("afterbegin", `<button>${enemy}</button><br>`);
+    enemyDiv.insertAdjacentHTML("beforeend", `<button>${enemy}</button><br>`);
 });
